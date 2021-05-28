@@ -1,4 +1,4 @@
-# General
+## General
 
 ### Q: What is server-side code execution and where do we host our server?
 A: Server-side execution allows users to run simple programs in a large variety of programming languages. The server is hosted on Google Cloud Platform and is based on an open source project called [judge0](https://github.com/judge0/judge0). Nothing is persisted and we don't store or access your code.
@@ -12,12 +12,12 @@ For Code App specific shortcuts, hold command to see the list.
 
 ---
 
-# Python & Node.js
+## Python & Node.js
 
 ### Q: My favourite NPM / Python module doesn't work!
 A: Many NPM / Python modules contain native components that need to be compiled when installing. These modules cannot be installed due to iOS's limitation. In addition, some modules only support desktop environment as some APIs are not available on iOS. However, you may create an issue if you want a specific module to be supported.
 
-# Version Control
+## Version Control
 
 ### Q: I can't clone a private repository
 A: You'll need to set your credentials at `Settings > Version Control > Authentication`. In many cases, 
