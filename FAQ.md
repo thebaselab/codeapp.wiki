@@ -7,3 +7,6 @@ It comes with the purchase of the app as we don’t feel like a monthly subscrip
 A: The editor shares most keyboard shortcuts with Visual Studio Code on desktop: https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf 
 
 For Code App specific shortcuts, hold command to see the list.
+
+## Q: My favourite NPM / Python module doesn't work!
+A: Many NPM / Python modules contain native components that need to be compiled when installing. These modules cannot be installed due to iOS's limitation. In addition, some modules only support desktop environment. However, you may create an issue to let us know you want a specific module to run on the app.
