@@ -19,6 +19,6 @@ A: Many NPM / Python modules contain native components that need to be compiled 
 
 ## Version Control
 
-### Q: I can't clone a private repository
+### Q: I can't clone a private repository or push changes to my repository
 A: You'll need to set your credentials at `Settings > Version Control > Authentication`. In many cases, 
 you need to use a personal access token instead of the regular password. For GitHub, see https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token
