@@ -2,7 +2,8 @@
 
 Here you can find some documentation and FAQs related to Code App.
 
-FAQ: https://github.com/thebaselab/codeapp/wiki/FAQ
+~~FAQ: https://github.com/thebaselab/codeapp/wiki/FAQ~~
+Migrated to: https://code.thebaselab.com
 
 ---
 
